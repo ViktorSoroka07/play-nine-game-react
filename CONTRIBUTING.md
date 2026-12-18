@@ -7,7 +7,7 @@ This guide covers architecture patterns, development practices, and testing appr
 - **React 19.0.0** — Latest with new JSX transform (no React import needed)
 - **TypeScript 5.9** — Strict mode enabled, 100% type-safe codebase
 - **Vite 6.4** — Lightning-fast build tool with React plugin
-- **Vitest 3.2** — Modern test runner with jsdom environment
+- **Vitest 5.1** — Modern test runner with jsdom environment
 - **React Compiler** (experimental) — Auto-memoization & optimization via `babel-plugin-react-compiler`
 - **ESLint + TypeScript ESLint** — React Hooks exhaustive-deps rule enforced
 
